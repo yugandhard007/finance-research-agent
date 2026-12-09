@@ -1,0 +1,259 @@
+{
+ "source": "Yahoo Finance chart API (daily, adjusted close)",
+ "fetched_at": "2026-12-09T05:20:50.976Z",
+ "tickers": {
+  "AAPL": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 354.05,
+   "return_1y_pct": 27.4,
+   "return_3y_pct": 87.5,
+   "return_5y_pct": 119.4,
+   "high_52w": 358.54,
+   "low_52w": 246.63,
+   "volatility_1y_pct": 25.0
+  },
+  "MSFT": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 476.88,
+   "return_1y_pct": -0.5,
+   "return_3y_pct": 30.3,
+   "return_5y_pct": 50.3,
+   "high_52w": 555.8,
+   "low_52w": 352.83,
+   "volatility_1y_pct": 34.1
+  },
+  "NVDA": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 129.86,
+   "return_1y_pct": -28.5,
+   "return_3y_pct": 179.0,
+   "return_5y_pct": 299.8,
+   "high_52w": 239.24,
+   "low_52w": 125.53,
+   "volatility_1y_pct": 51.2
+  },
+  "AMD": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 418.96,
+   "return_1y_pct": 92.2,
+   "return_3y_pct": 245.1,
+   "return_5y_pct": 164.5,
+   "high_52w": 649.42,
+   "low_52w": 190.95,
+   "volatility_1y_pct": 76.8
+  },
+  "INTC": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 55.35,
+   "return_1y_pct": 33.7,
+   "return_3y_pct": 28.2,
+   "return_5y_pct": 21.3,
+   "high_52w": 140.94,
+   "low_52w": 36.05,
+   "volatility_1y_pct": 87.3
+  },
+  "AVGO": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 312.04,
+   "return_1y_pct": -19.4,
+   "return_3y_pct": 246.6,
+   "return_5y_pct": 515.7,
+   "high_52w": 481.57,
+   "low_52w": 291.53,
+   "volatility_1y_pct": 50.7
+  },
+  "QCOM": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 156.7,
+   "return_1y_pct": -8.5,
+   "return_3y_pct": 28.7,
+   "return_5y_pct": -2.7,
+   "high_52w": 251.02,
+   "low_52w": 124.07,
+   "volatility_1y_pct": 57.1
+  },
+  "GOOGL": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 284.55,
+   "return_1y_pct": -11.1,
+   "return_3y_pct": 118.0,
+   "return_5y_pct": 102.6,
+   "high_52w": 402.62,
+   "low_52w": 265.29,
+   "volatility_1y_pct": 34.7
+  },
+  "AMZN": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 259.43,
+   "return_1y_pct": 13.0,
+   "return_3y_pct": 76.4,
+   "return_5y_pct": 47.9,
+   "high_52w": 284.02,
+   "low_52w": 198.79,
+   "volatility_1y_pct": 34.3
+  },
+  "META": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 660.62,
+   "return_1y_pct": -1.6,
+   "return_3y_pct": 105.3,
+   "return_5y_pct": 105.6,
+   "high_52w": 777.59,
+   "low_52w": 525.72,
+   "volatility_1y_pct": 42.6
+  },
+  "KO": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 97.05,
+   "return_1y_pct": 42.1,
+   "return_3y_pct": 80.0,
+   "return_5y_pct": 113.7,
+   "high_52w": 99.48,
+   "low_52w": 67.54,
+   "volatility_1y_pct": 18.9
+  },
+  "PEP": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 137.1,
+   "return_1y_pct": -1.5,
+   "return_3y_pct": -9.2,
+   "return_5y_pct": 2.0,
+   "high_52w": 170.49,
+   "low_52w": 123.73,
+   "volatility_1y_pct": 22.0
+  },
+  "TSLA": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 364.7,
+   "return_1y_pct": -19.8,
+   "return_3y_pct": 52.7,
+   "return_5y_pct": -4.4,
+   "high_52w": 489.88,
+   "low_52w": 298.32,
+   "volatility_1y_pct": 48.9
+  },
+  "ORCL": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 97.18,
+   "return_1y_pct": -54.7,
+   "return_3y_pct": -14.1,
+   "return_5y_pct": 14.6,
+   "high_52w": 248.15,
+   "low_52w": 94.8,
+   "volatility_1y_pct": 61.9
+  },
+  "CRM": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 183.38,
+   "return_1y_pct": -29.0,
+   "return_3y_pct": -28.1,
+   "return_5y_pct": -34.4,
+   "high_52w": 266.23,
+   "low_52w": 150.12,
+   "volatility_1y_pct": 47.4
+  },
+  "ADBE": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 220.58,
+   "return_1y_pct": -36.3,
+   "return_3y_pct": -64.0,
+   "return_5y_pct": -67.1,
+   "high_52w": 357.53,
+   "low_52w": 193.41,
+   "volatility_1y_pct": 41.9
+  },
+  "TXN": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 276.17,
+   "return_1y_pct": 54.6,
+   "return_3y_pct": 93.1,
+   "return_5y_pct": 65.2,
+   "high_52w": 332.28,
+   "low_52w": 173.49,
+   "volatility_1y_pct": 47.6
+  },
+  "MU": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 665.15,
+   "return_1y_pct": 180.7,
+   "return_3y_pct": 784.5,
+   "return_5y_pct": 711.0,
+   "high_52w": 1213.56,
+   "low_52w": 225.52,
+   "volatility_1y_pct": 87.6
+  },
+  "SPY": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 724.36,
+   "return_1y_pct": 6.8,
+   "return_3y_pct": 63.6,
+   "return_5y_pct": 70.0,
+   "high_52w": 779.09,
+   "low_52w": 631.97,
+   "volatility_1y_pct": 15.1
+  },
+  "QQQ": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 649.73,
+   "return_1y_pct": 4.4,
+   "return_3y_pct": 69.5,
+   "return_5y_pct": 70.0,
+   "high_52w": 759.66,
+   "low_52w": 558.28,
+   "volatility_1y_pct": 23.8
+  },
+  "SMH": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 422.91,
+   "return_1y_pct": 16.4,
+   "return_3y_pct": 166.0,
+   "return_5y_pct": 185.9,
+   "high_52w": 668.91,
+   "low_52w": 339.24,
+   "volatility_1y_pct": 48.2
+  },
+  "XLK": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 159.55,
+   "return_1y_pct": 9.4,
+   "return_3y_pct": 75.2,
+   "return_5y_pct": 96.2,
+   "high_52w": 202,
+   "low_52w": 127.5,
+   "volatility_1y_pct": 31.6
+  },
+  "XLP": {
+   "currency": "USD",
+   "last_date": "2026-12-08",
+   "last_close": 91.98,
+   "return_1y_pct": 20.4,
+   "return_3y_pct": 40.6,
+   "return_5y_pct": 49.4,
+   "high_52w": 92.68,
+   "low_52w": 76.62,
+   "volatility_1y_pct": 15.8
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "_note": "Figures as reported in each company's 10-K (USD millions). Used to check that the XBRL parser picks the right fiscal period.",
+  "facts": [
+    {"ticker": "AAPL", "fiscal_year": 2024, "field": "revenue", "value": 391035},
+    {"ticker": "AAPL", "fiscal_year": 2025, "field": "revenue", "value": 416161},
+    {"ticker": "AAPL", "fiscal_year": 2024, "field": "net_income", "value": 93736},
+    {"ticker": "NVDA", "fiscal_year": 2024, "field": "revenue", "value": 60922},
+    {"ticker": "NVDA", "fiscal_year": 2025, "field": "revenue", "value": 130497},
+    {"ticker": "NVDA", "fiscal_year": 2025, "field": "net_income", "value": 72880},
+    {"ticker": "MSFT", "fiscal_year": 2024, "field": "revenue", "value": 245122},
+    {"ticker": "MSFT", "fiscal_year": 2025, "field": "revenue", "value": 281724},
+    {"ticker": "MSFT", "fiscal_year": 2024, "field": "net_income", "value": 88136},
+    {"ticker": "AMD", "fiscal_year": 2024, "field": "revenue", "value": 25785},
+    {"ticker": "INTC", "fiscal_year": 2024, "field": "revenue", "value": 53101},
+    {"ticker": "INTC", "fiscal_year": 2024, "field": "net_income", "value": -18756},
+    {"ticker": "GOOGL", "fiscal_year": 2024, "field": "revenue", "value": 350018},
+    {"ticker": "AMZN", "fiscal_year": 2024, "field": "revenue", "value": 637959},
+    {"ticker": "AMZN", "fiscal_year": 2024, "field": "net_income", "value": 59248},
+    {"ticker": "META", "fiscal_year": 2024, "field": "revenue", "value": 164501},
+    {"ticker": "TSLA", "fiscal_year": 2024, "field": "revenue", "value": 97690},
+    {"ticker": "KO", "fiscal_year": 2024, "field": "revenue", "value": 47061},
+    {"ticker": "PEP", "fiscal_year": 2024, "field": "revenue", "value": 91854},
+    {"ticker": "AVGO", "fiscal_year": 2024, "field": "revenue", "value": 51574}
+  ]
+}

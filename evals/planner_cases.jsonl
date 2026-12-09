@@ -1,0 +1,20 @@
+{"q": "Analyze NVIDIA's financial performance and competitive position in AI chips", "focus": ["NVDA"], "peers_any_of": ["AMD", "INTC", "AVGO", "QCOM", "TXN", "MU"]}
+{"q": "Compare NVIDIA with AMD and Intel on growth, profitability and valuation", "focus": ["NVDA", "AMD", "INTC"]}
+{"q": "Is Apple expensive right now?", "focus": ["AAPL"], "peers_any_of": ["MSFT", "GOOGL", "AMZN", "META"]}
+{"q": "How has Microsoft's operating margin changed over five years?", "focus": ["MSFT"], "peers_any_of": ["AAPL", "GOOGL", "AMZN", "META"]}
+{"q": "Coca-Cola vs PepsiCo: who converts more revenue into free cash flow?", "focus": ["KO", "PEP"]}
+{"q": "Research memo on $TSLA", "focus": ["TSLA"]}
+{"q": "Which semiconductor company has the strongest balance sheet?", "focus": ["NVDA", "AMD", "INTC", "AVGO", "QCOM"]}
+{"q": "Give me a view on Broadcom's valuation against chip peers", "focus": ["AVGO"], "peers_any_of": ["NVDA", "AMD", "INTC", "QCOM", "TXN", "MU"]}
+{"q": "Alphabet and Meta: compare ad-driven margins", "focus": ["GOOGL", "META"]}
+{"q": "Is Amazon's free cash flow recovering?", "focus": ["AMZN"], "peers_any_of": ["AAPL", "MSFT", "GOOGL", "META"]}
+{"q": "Salesforce vs Adobe vs Oracle growth", "focus": ["CRM", "ADBE", "ORCL"]}
+{"q": "Analyze Micron alone, operations only", "focus": ["MU"], "peers_none": true}
+{"q": "How does Texas Instruments compare with Qualcomm on R&D intensity?", "focus": ["TXN", "QCOM"]}
+{"q": "What is Intel's debt situation?", "focus": ["INTC"], "peers_any_of": ["NVDA", "AMD", "AVGO", "QCOM", "TXN", "MU"]}
+{"q": "Compare enterprise software names on valuation", "focus": ["ORCL", "CRM", "ADBE"]}
+{"q": "Google's cloud push: has it hurt margins?", "focus": ["GOOGL"], "peers_any_of": ["AAPL", "MSFT", "AMZN", "META"]}
+{"q": "META metadata quality aside, how profitable is Meta?", "focus": ["META"], "peers_any_of": ["AAPL", "MSFT", "GOOGL", "AMZN"]}
+{"q": "Beverage sector: who has the better margins?", "focus": ["KO", "PEP"]}
+{"q": "Tesla vs Apple on cash generation", "focus": ["TSLA", "AAPL"]}
+{"q": "AMD's data-center growth and what it means for its P/E", "focus": ["AMD"], "peers_any_of": ["NVDA", "INTC", "AVGO", "QCOM", "TXN", "MU"]}

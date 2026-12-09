@@ -1,0 +1,19 @@
+[project]
+name = "finagent"
+version = "0.1.0"
+description = "Equity research agent on SEC 10-K data: plans, fetches in parallel, validates, and writes a memo whose numbers are traced to source."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.18", "pydantic>=2.7"]
+
+[project.scripts]
+finagent = "finagent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
