@@ -9,6 +9,6 @@
 | Grounding check flags real numbers | 0% (100) | ≤2% |
 | End-to-end runs with a valid report | 100% (20 questions) | ≥95% |
 | Memo numbers traced to facts (mean / min) | 100% / 100% | report only |
-| Latency per question (p50 / max) | 0.006s / 0.011s | report only |
+| Latency per question (p50 / max) | 0.008s / 0.014s | report only |
 
 **Release gate: PASS**

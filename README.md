@@ -13,7 +13,7 @@ python -m finagent "Analyze NVIDIA's financial performance and competitive posit
 | Data | SEC EDGAR XBRL company facts (10-K, 6 fiscal years) + daily prices, 18 companies in the offline snapshot, any US filer in live mode |
 | Agent | Planner → analyst approval gate → parallel tool waves → validator → self-correcting re-plan → rules scorecard → memory → writer → grounding check |
 | LLM | Claude via the Anthropic SDK, structured outputs with Pydantic; runs fully offline with a rules planner and template writer |
-| Evals | 8-check release gate: figure extraction, planner, validator fault injection, number grounding, end-to-end |
+| Evals | 8-check release gate: figure extraction, planner, validator fault injection, number grounding, end-to-end; passes offline and with Claude |
 
 ## Architecture
 
@@ -46,6 +46,21 @@ Who decides what, the data traps handled and the reliability design are in [docs
 | Grounding check catches fabricated numbers | 97% (100) | ≥95% |
 | Grounding check flags real numbers | 0% (100) | ≤2% |
 | End-to-end runs with a valid report | 100% (20 questions) | ≥95% |
+
+### With Claude planning and writing
+
+`python evals/run_evals.py --llm`, run on 9 Dec 2026 with an Anthropic API key and the repo's default model setting (`claude-opus-5-5`, effort `medium`). Results: [evals/results/latest_llm.md](evals/results/latest_llm.md).
+
+| Eval | Result |
+|---|---|
+| Release gate (same 8 checks) | PASS |
+| Claude planner picks the expected companies | 90% (18 of 20) |
+| Claude planner peer policy | 85% (17 of 20) |
+| End-to-end runs with a valid report | 100% (20 questions) |
+| Memo numbers traced to facts, mean / worst memo | 98% / 75% |
+| Latency per question, p50 / max | 41.4s / 53.5s |
+
+What the planner "misses" are mostly defensible choices outside a narrow label set: it adds Oracle as a peer for Microsoft, Amazon and Alphabet, adds Texas Instruments and Micron to "which semiconductor company", and counts Microsoft among enterprise software names. The writer is the weaker part: on average 98% of memo numbers trace back to the facts, but the worst memo still had a quarter of its numbers ungrounded after the one repair round. Those numbers are flagged in the report rather than hidden. Tightening the writer prompt and allowing a second repair round is the next improvement. The run date and model setting were recorded by hand for this run; the harness now writes them into the result file.
 
 How to read these honestly:
 - **Figure extraction** compares the parser's output with figures from the companies' 10-Ks (for example Apple FY2024 revenue $391,035M, NVIDIA FY2025 $130,497M). It is the check that caught the filing-year trap.
@@ -121,7 +136,7 @@ skills/           a skill file so a coding agent can run the researcher on reque
 - The offline snapshot covers 18 large US companies; banks and insurers need different statements and ratios.
 - 10-K data only: no quarterly trends, consensus estimates or news sentiment yet. Adding 10-Q facts and a news tool with source filtering is the next step.
 - The DCF is deliberately simple and conservative; the reverse-DCF return is the more useful number for comparison.
-- The Claude planner and writer are wired, tested with a mocked model, and scored by `evals/run_evals.py --llm`; the published numbers above are from the offline path.
+- The LLM writer does not yet reach 100% number grounding on every memo (see the evaluation above); ungrounded numbers are listed in each report's provenance section.
 
 ## Data and disclaimer
 

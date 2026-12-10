@@ -130,7 +130,7 @@ def eval_grounding(reports) -> dict:
         facts = json.loads(json.dumps(fact_sheet(r.metrics, r.history, r.valuations, r.scorecards,
                                                  r.validation, r.changes_since_last_run), default=str))
         for _ in range(5):
-            tk = rng.choice(list(r.metrics))
+            tk = rng.choice(sorted(r.metrics))  # sorted: fetch order varies between runs
             kinds: dict = {}
             grounding.collect_facts({"metrics": {tk: facts["metrics"][tk]}}, kinds=kinds)
             vals = [v for v in kinds.get("pct", []) if abs(v) > 5 and not float(v).is_integer()]
@@ -149,7 +149,7 @@ def eval_grounding(reports) -> dict:
 
 def eval_e2e(use_llm: bool) -> tuple[dict, list]:
     cases = [json.loads(line) for line in (ROOT / "evals" / "planner_cases.jsonl").read_text().splitlines() if line]
-    ok, lat, grounded, reports, fails = 0, [], [], [], []
+    ok, lat, grounded, reports, fails, per_q = 0, [], [], [], [], []
     for c in cases:
         t0 = time.perf_counter()
         try:
@@ -158,6 +158,8 @@ def eval_e2e(use_llm: bool) -> tuple[dict, list]:
             good = bool(r.scorecards) and not r.validation.errors
             ok += good
             grounded.append(r.grounding["grounded_rate"])
+            per_q.append({"q": c["q"], "planner": r.plan.planner, "writer": r.writer,
+                          "grounded_rate": r.grounding["grounded_rate"], "ungrounded": r.grounding["ungrounded"]})
             if not good:
                 fails.append({"q": c["q"], "errors": r.validation.errors})
         except Exception as e:  # noqa: BLE001
@@ -165,14 +167,17 @@ def eval_e2e(use_llm: bool) -> tuple[dict, list]:
         lat.append(time.perf_counter() - t0)
     return ({"success": ok / len(cases), "n": len(cases), "grounded_rate_mean": round(statistics.mean(grounded), 3),
              "grounded_rate_min": min(grounded), "latency_p50_s": round(statistics.median(lat), 3),
-             "latency_max_s": round(max(lat), 3), "failures": fails}, reports)
+             "latency_max_s": round(max(lat), 3), "failures": fails, "per_question": per_q}, reports)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--llm", action="store_true")
     a = ap.parse_args()
-    res = {"data": eval_data_accuracy(), "planner_rules": eval_planner(False)}
+    from finagent import config
+    res = {"run": {"model": config.MODEL if a.llm else None, "effort": config.EFFORT if a.llm else None,
+                   "date": date.today().isoformat()},
+           "data": eval_data_accuracy(), "planner_rules": eval_planner(False)}
     if a.llm:
         res["planner_llm"] = eval_planner(True)
     res["validator"] = eval_validator()

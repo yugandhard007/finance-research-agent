@@ -1,0 +1,152 @@
+{
+  "data": {
+    "score": 1.0,
+    "n": 20,
+    "misses": []
+  },
+  "planner_rules": {
+    "focus_exact": 1.0,
+    "peer_policy": 1.0,
+    "n": 20,
+    "misses": []
+  },
+  "planner_llm": {
+    "focus_exact": 0.9,
+    "peer_policy": 0.85,
+    "n": 20,
+    "misses": [
+      {
+        "q": "How has Microsoft's operating margin changed over five years?",
+        "expected": [
+          "MSFT"
+        ],
+        "got": [
+          "MSFT"
+        ],
+        "peers": [
+          "GOOGL",
+          "AMZN",
+          "ORCL",
+          "AAPL"
+        ]
+      },
+      {
+        "q": "Which semiconductor company has the strongest balance sheet?",
+        "expected": [
+          "NVDA",
+          "AMD",
+          "INTC",
+          "AVGO",
+          "QCOM"
+        ],
+        "got": [
+          "NVDA",
+          "AMD",
+          "INTC",
+          "AVGO",
+          "QCOM",
+          "TXN",
+          "MU"
+        ],
+        "peers": []
+      },
+      {
+        "q": "Is Amazon's free cash flow recovering?",
+        "expected": [
+          "AMZN"
+        ],
+        "got": [
+          "AMZN"
+        ],
+        "peers": [
+          "MSFT",
+          "GOOGL",
+          "META",
+          "ORCL"
+        ]
+      },
+      {
+        "q": "Compare enterprise software names on valuation",
+        "expected": [
+          "ORCL",
+          "CRM",
+          "ADBE"
+        ],
+        "got": [
+          "MSFT",
+          "ORCL",
+          "CRM",
+          "ADBE"
+        ],
+        "peers": []
+      },
+      {
+        "q": "Google's cloud push: has it hurt margins?",
+        "expected": [
+          "GOOGL"
+        ],
+        "got": [
+          "GOOGL"
+        ],
+        "peers": [
+          "MSFT",
+          "AMZN",
+          "ORCL"
+        ]
+      }
+    ]
+  },
+  "validator": {
+    "fault_recall": 1.0,
+    "clean_error_rate": 0.0,
+    "n_injections": 108,
+    "per_fault_recall": {
+      "revenue_unit_error": 1.0,
+      "operating_above_gross": 1.0,
+      "negative_revenue": 1.0,
+      "gross_margin_impossible": 1.0,
+      "negative_price": 1.0,
+      "stale_filing": 1.0
+    },
+    "missing_ticker_caught": true,
+    "n_companies": 18
+  },
+  "e2e": {
+    "success": 1.0,
+    "n": 20,
+    "grounded_rate_mean": 0.982,
+    "grounded_rate_min": 0.75,
+    "latency_p50_s": 41.391,
+    "latency_max_s": 53.48,
+    "failures": []
+  },
+  "grounding": {
+    "fake_recall": 1.0,
+    "real_false_flag": 0.0,
+    "n_fake": 100,
+    "n_real": 100
+  },
+  "gate": {
+    "passed": true,
+    "checks": {
+      "data_accuracy": true,
+      "planner_focus_exact": true,
+      "planner_peer_policy": true,
+      "validator_fault_recall": true,
+      "validator_clean_error_rate": true,
+      "grounding_fake_recall": true,
+      "grounding_real_false_flag": true,
+      "e2e_success": true
+    },
+    "thresholds": {
+      "data_accuracy": 1.0,
+      "planner_focus_exact": 0.9,
+      "planner_peer_policy": 0.9,
+      "validator_fault_recall": 0.95,
+      "validator_clean_error_rate_max": 0.0,
+      "grounding_fake_recall": 0.95,
+      "grounding_real_false_flag_max": 0.02,
+      "e2e_success": 0.95
+    }
+  }
+}

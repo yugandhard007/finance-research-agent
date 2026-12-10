@@ -1,4 +1,9 @@
 {
+  "run": {
+    "model": null,
+    "effort": null,
+    "date": "2026-12-09"
+  },
   "data": {
     "score": 1.0,
     "n": 20,
@@ -30,9 +35,151 @@
     "n": 20,
     "grounded_rate_mean": 1.0,
     "grounded_rate_min": 1.0,
-    "latency_p50_s": 0.006,
-    "latency_max_s": 0.011,
-    "failures": []
+    "latency_p50_s": 0.008,
+    "latency_max_s": 0.014,
+    "failures": [],
+    "per_question": [
+      {
+        "q": "Analyze NVIDIA's financial performance and competitive position in AI chips",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Compare NVIDIA with AMD and Intel on growth, profitability and valuation",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Is Apple expensive right now?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "How has Microsoft's operating margin changed over five years?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Coca-Cola vs PepsiCo: who converts more revenue into free cash flow?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Research memo on $TSLA",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Which semiconductor company has the strongest balance sheet?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Give me a view on Broadcom's valuation against chip peers",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Alphabet and Meta: compare ad-driven margins",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Is Amazon's free cash flow recovering?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Salesforce vs Adobe vs Oracle growth",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Analyze Micron alone, operations only",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "How does Texas Instruments compare with Qualcomm on R&D intensity?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "What is Intel's debt situation?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Compare enterprise software names on valuation",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Google's cloud push: has it hurt margins?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "META metadata quality aside, how profitable is Meta?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Beverage sector: who has the better margins?",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "Tesla vs Apple on cash generation",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      },
+      {
+        "q": "AMD's data-center growth and what it means for its P/E",
+        "planner": "rules",
+        "writer": "template",
+        "grounded_rate": 1.0,
+        "ungrounded": []
+      }
+    ]
   },
   "grounding": {
     "fake_recall": 0.97,
