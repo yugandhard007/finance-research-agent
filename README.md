@@ -2,6 +2,10 @@
 
 An equity research agent that answers questions like *"Analyze NVIDIA's position in AI chips"* or *"Coca-Cola vs PepsiCo: who converts more revenue into free cash flow?"* from companies' **SEC 10-K filings and market prices**. It plans the research, fetches data in parallel, validates it with deterministic checks, scores each company with a fixed rules table, remembers previous runs, and writes a memo in which **every number is traced back to source data**.
 
+**Demo** (live run: a Coca-Cola vs PepsiCo question turned into a research memo; recorded with Claude): [full video with captions](assets/demo.mp4)
+
+![Demo](assets/demo.gif)
+
 LLMs are good at language and bad at arithmetic and consistency. This agent uses Claude only where language helps (understanding the question, choosing peers, writing prose) and keeps every number, check and verdict in tested code.
 
 ```bash
